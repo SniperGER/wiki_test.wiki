@@ -1,8 +1,8 @@
 <div style="display: flex; align-items: center">
     <span>Made with</span>
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./images/footer_image_dark.svg">
-        <img src="footer_image_light.svg" height="20" style="padding: 0 4px" />
+        <source media="(prefers-color-scheme: dark)" srcset="./footer_image_dark.svg">
+        <img src="./footer_image_light.svg" height="20" style="padding: 0 4px" />
     </picture>
     <span>by Team FESTIVAL</span>
 </div>
