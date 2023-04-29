@@ -1,7 +1,8 @@
 <div style="display: flex; align-items: center">
     <span>Made with</span>
     <picture>
-        <img src="https://cdn.sstatic.net/Img/unified/sprites.svg" height="20" style="padding: 0 4px" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://media.festival.tf/paradise/footer_image_dark.png">
+        <img src="https://media.festival.tf/paradise/footer_image_light.png" height="20" style="padding: 0 4px" />
     </picture>
     <span>by Team FESTIVAL</span>
 </div>
