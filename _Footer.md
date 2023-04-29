@@ -1,4 +1,4 @@
-<p align="center">
+<div align="center">
     <p style="display: flex; align-items: center">
         <span>Made with</span>
         <picture>
@@ -9,4 +9,4 @@
     </p>
 
     [Twitter @festivaldev](https://twitter.com/festivaldev) | [festival.tf](https://festival.tf)
-</p>
+</div>
