@@ -8,5 +8,5 @@
         <span>by Team FESTIVAL</span>
     </p>
 
-    [Twitter @festivaldev](https://twitter.com/festivaldev) | [festival.tf](https://festival.tf)
+[Twitter @festivaldev](https://twitter.com/festivaldev) | [festival.tf](https://festival.tf)
 </div>
