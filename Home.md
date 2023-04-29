@@ -1,1 +1,13 @@
-Welcome to the wiki_test wiki!
+<p style="text-align: center">
+    <img src="./images/paradise_logo.png" />
+</p>
+
+Welcome to the Paradise Wiki! This wiki contains all the information you need to get UberStrike up and running again.
+
+If you just want to play the game again, [[download UberStrike|ClientDownload]] and read the [[Client Installation instructions|ClientInstallation]].
+
+If you're interested in hosting your own server, check out the instructions on [[how to host a server|Installation-Server]].  
+Looking to get your server added to the official Paradise server list? Please contact us.  
+> :information_source: If you're promoting a random Discord server, you're not entitled to be selected.
+
+For any other question, open a new discussion here on GitHub or join our [Discord server](https://discord.gg/5PSspzWTCJ).
