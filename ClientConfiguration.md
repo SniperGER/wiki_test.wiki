@@ -16,7 +16,7 @@ UpdateUrl                 | `string`  | `https://paradise.festival.tf:5054/updat
 <details>
     <summary>
         <sup>[1]</sup>
-        Allowed values for <i>UpdateChannel</i>
+        Allowed values for `UpdateChannel`
     </summary>
     <ul>
         <li><code>Stable</code></li>
