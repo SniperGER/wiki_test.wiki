@@ -1,7 +1,7 @@
 #### Client
 * [[Downloading UberStrike|ClientDownloadingUberStrike]]
 * [[Installing Paradise|ClientInstallingParadise]]
-* [Client Configuration]()
+* [[Client Configuration|ClientConfiguration]]
     * [Discord Rich Presence]()
 
 ***
