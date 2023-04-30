@@ -2,7 +2,7 @@
 * [[Downloading UberStrike|ClientDownloadingUberStrike]]
 * [[Installing Paradise|ClientInstallingParadise]]
 * [[Client Configuration|ClientConfiguration]]
-    * [Discord Rich Presence]()
+    * [[Discord Rich Presence|ClientDiscordRPC]]
 
 ***
 

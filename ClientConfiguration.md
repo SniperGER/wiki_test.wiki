@@ -1,6 +1,6 @@
 # Client Configuration
 This is a list of available client options, which can be configured in `<path to UberStrike>\UberStrike_Data\Paradise.Settings.Client.xml`.  
-You should only ever need to edit this config file if you intend to play on any server other than the official Paradise server(s).
+You should only ever need to edit this config file if you intend to play on any server other than the official Paradise server(s), or if you decide to disable Discord Rich Presence or automatic updates.
 
 **Key**                   | **Type**  | **Default**                                  | **Description**
 ---                       | ---       | ---                                          | ---
