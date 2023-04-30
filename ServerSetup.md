@@ -10,7 +10,7 @@
     * [archive.org](https://archive.org/details/photon-server-sdk_v4-0-29-11263)
 
 ## Installation
-* Download the [latest Server release](https://github.com/festivaldev/Paradise/releases/latest/download/Paradise-Server-win_x86_64.zip) (Windows only) and extract it to a directory of your choice.
+* Download the [latest Server release](https://github.com/festivaldev/Paradise/releases/latest/download/Paradise-server-win-x86_64.zip) (Windows only) and extract it to a directory of your choice.
 * Download and extract the Photon OnPremise Server SDK to a directory of your choice.
     * The SDK is a self-extracting 7-Zip archive that can also be extracted by opening the file within 7-Zip itself instead of running the `.exe`.
 * Due to legal reasons, some assembly files cannot be shipped with Paradise, so you'll need to do copy them in order to run the server. For that, you have two options:
