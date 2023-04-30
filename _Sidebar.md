@@ -12,6 +12,7 @@
     * [Service Configuration]()
     * [HTTPS/SSL]()
     * [Automatic Client Updates]()
+    * [Setting up Multi-Server]()
 * [Commands]()
 * [Tray Application]()
 * [Discord Bot Integration]()
