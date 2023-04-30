@@ -17,7 +17,6 @@
 * For **Patch File**, select `Paradise.Patch.xml`, which should be located in the `UberStrike_Data` directory
 * Finally, click **Patch!** and let UniversalUnityPatcher do its magic
     * While the patcher is designed to work with .NET assemblies on Windows, it should also work with the macOS binaries. However, this has not been tested and is therefore not guaranteed to work
-    * ~~Support for UberStrike on SteamOS (using Proton) will be tested very soon.~~ See instructions below for setting up UberStrike/Paradise on SteamOS
 
 You are now ready to play UberStrike on the official Paradise server(s)! Just launch the game and enjoy the memories.
 
@@ -45,4 +44,4 @@ To prepare UberStrike on SteamOS, you have two ways:
     * Alternatively, copy the `Managed` and `Maps` directories, as well as `Paradise.Settings.Client.xml` from your local UberStrike installation to your network share, replacing existing files if asked.
 
 ### Other Servers
-If you're hosting your own server or would like to connect to any server other than the official Paradise server(s), please consult the [[Client Configuration|Configuration-Client]].
+If you're hosting your own server or would like to connect to any server other than the official Paradise server(s), please consult the [[Client Configuration|ClientConfiguration]].
