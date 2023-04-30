@@ -9,7 +9,7 @@ Discord Rich Presence is fully optional and is only enabled if each of the follo
 Location                             | Displayed Text/Example                                   | Shows Time Elapsed | Shows Time Remaining
 ---                                  | ---                                                      | ---                | ---
 Loading Screen<br>(Before Main Menu) | <code>Playing UberStrike</code>                          | No                 | No
-Main Menu                            | <code>Main Menu<br>Home Screen</code>                    | No                 | No
+Main Menu                            | `Main Menu`<br>`Home Screen`                     | No                 | No
 Server Browser                       | <code>Main Menu<br>Browsing Servers</code>               | No                 | No
 Player Statistics                    | <code>Main Menu<br>Looking at Statistics</code>          | No                 | No
 Shop                                 | <code>Main Menu<br>Buying Gear</code>                    | No                 | No
