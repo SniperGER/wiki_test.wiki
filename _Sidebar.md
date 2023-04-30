@@ -8,7 +8,7 @@
 
 #### Server
 * [[Server Setup|ServerSetup]]
-* [Server Configuration]()
+* [[Server Configuration|ServerConfiguration]]
     * [Service Configuration]()
     * [HTTPS/SSL]()
     * [Automatic Client Updates]()
