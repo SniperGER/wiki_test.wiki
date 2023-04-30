@@ -8,16 +8,16 @@ Discord Rich Presence is fully optional and is only enabled if each of the follo
 ## Possible Activities
 Location                             | Displayed Text/Example                                   | Shows Time Elapsed | Shows Time Remaining
 ---                                  | ---                                                      | ---                | ---
-Loading Screen<br>(Before Main Menu) | <code>Playing UberStrike</code>                          | No                 | No
+Loading Screen<br>(Before Main Menu) | `Playing UberStrike`                          | No                 | No
 Main Menu                            | `Main Menu`<br>`Home Screen`                     | No                 | No
-Server Browser                       | <code>Main Menu<br>Browsing Servers</code>               | No                 | No
-Player Statistics                    | <code>Main Menu<br>Looking at Statistics</code>          | No                 | No
-Shop                                 | <code>Main Menu<br>Buying Gear</code>                    | No                 | No
-Inbox                                | <code>Main Menu<br>Reading Inbox Messages</code>         | No                 | No
-Clan                                 | <code>Main Menu<br>Messaging Clan Members</code>         | No                 | No
-Explore Maps                         | <code>Main Menu<br>Exploring Maps</code>                 | No                 | No
-Lobby Chat                           | <code>Main Menu<br>Chatting with Players</code>          | No                 | No
-Training                             | <code>Training<br>Gideon's Tower<br>00:34 elapsed</code> | Yes                | No
+Server Browser                       | `Main Menu`<br>`Browsing Servers`               | No                 | No
+Player Statistics                    | `Main Menu`<br>`Looking at Statistics`          | No                 | No
+Shop                                 | `Main Menu`<br>`Buying Gear`                    | No                 | No
+Inbox                                | `Main Menu`<br>`Reading Inbox Messages`         | No                 | No
+Clan                                 | `Main Menu`<br>`Messaging Clan Members`         | No                 | No
+Explore Maps                         | `Main Menu`<br>`Exploring Maps`                 | No                 | No
+Lobby Chat                           | `Main Menu`<br>`Chatting with Players`          | No                 | No
+Training                             | `Training`<br>`Gideon's Tower`<br>`00:34 elapsed` | Yes                | No
 
 While playing a match, there are different activities depending on the current match state:
 
