@@ -7,12 +7,13 @@
 ***
 
 #### Server
-* [Server Setup]()
+* [[Server Setup|ServerSetup]]
 * [Server Configuration]()
     * [Service Configuration]()
     * [HTTPS/SSL]()
     * [Automatic Client Updates]()
 * [Commands]()
+* [Tray Application]()
 * [Discord Bot Integration]()
 
 ***
