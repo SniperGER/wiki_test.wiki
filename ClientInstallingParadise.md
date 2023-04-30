@@ -1,6 +1,6 @@
 # Installing Paradise
 ## Requirements
-* UberStrike, as described [[here|Installation-Downloading-UberStrike]]
+* UberStrike, as described [[here|ClientDownloadingUberStrike]]
 * [UniversalUnityPatcher](https://github.com/festivaldev/UniversalUnityPatcher)
 
 ## Instructions
