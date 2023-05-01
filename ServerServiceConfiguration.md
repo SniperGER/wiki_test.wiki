@@ -38,7 +38,13 @@ If you are playing on official Paradise server(s), levels are just cosmetic, as 
     <table>
         <tr>
             <th>Level</th>
-            <th>XP Required</th>
+            <th>XP</th>
+            <th>Level</th>
+            <th>XP</th>
+            <th>Level</th>
+            <th>XP</th>
+            <th>Level</th>
+            <th>XP</th>
         </tr>
         <tr><td><b>1</b></td><td><b>0</b></td><td><b>26</b></td><td>136500</td><td><b>51</b></td><td>465200</td><td><b>76</b></td><td>961600</td></tr>
         <tr><td><b>2</b></td><td><b>800</b></td><td><b>27</b></td><td>146200</td><td><b>52</b></td><td>482000</td><td><b>77</b></td><td>984700</td></tr>
