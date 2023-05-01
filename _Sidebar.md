@@ -3,6 +3,7 @@
 * [[Installing Paradise|ClientInstallingParadise]]
 * [[Client Configuration|ClientConfiguration]]
     * [[Discord Rich Presence|ClientDiscordRPC]]
+* [Client Patches]()
 
 ***
 
@@ -10,7 +11,7 @@
 * [[Server Setup|ServerSetup]]
 * [[Server Configuration|ServerConfiguration]]
     * [Service Configuration]()
-    * [HTTPS/SSL]()
+    * [[HTTPS/SSL|ServerSSLSetup]]
     * [Automatic Client Updates]()
     * [Setting up Multi-Server]()
 * [Commands]()
