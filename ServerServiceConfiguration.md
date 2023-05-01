@@ -15,7 +15,7 @@ If you are playing on official Paradise server(s), levels are just cosmetic, as 
 | Key | Type | Default | Description |
 |---|---|---|---|
 | MaxLevel | `int` | `100` | Defines the maximum level a player can reach. Vanilla UberStrike is capped at level 80. |
-| XpRequiredPerLevel | `Dictionary<string, int>` | [GTA Online values](https://gta.fandom.com/wiki/Rank#Ranks_1-120)<br>(you may need to click "Expand") | A dictionary of levels and the respective amount of XP to reach it. |
+| XpRequiredPerLevel | `Dictionary<string, int>` | _See table below_ | A dictionary of levels and the respective amount of XP to reach it. |
 | PointsBaseLoser | `int` | `16` | Amount of received points when **loosing** a round. |
 | PointsPerMinuteLoser | `int` | `32` | Amount of received points for every minute played when **loosing** a round. |
 | PointsBaseWinner | `int` | `50` | Amount of received points when **winning** a round. |
@@ -32,6 +32,116 @@ If you are playing on official Paradise server(s), levels are just cosmetic, as 
 | XpNutshot | `int` | `25` | XP for every nutshot. |
 | XpSmackdown | `int` | `20` | XP for every smackdown (melee kill). |
 | XpKill | `int` | `50` | XP for every regular kill. |
+
+<details>
+    <summary>List of XP required to reach a certain level</summary>
+    <table>
+        <tr>
+            <th>Level</th>
+            <th>XP Required</th>
+        </tr>
+        <tr><td>1</td><td>0</td></tr>
+        <tr><td>2</td><td>800</td></tr>
+        <tr><td>3</td><td>2100</td></tr>
+        <tr><td>4</td><td>3800</td></tr>
+        <tr><td>5</td><td>6100</td></tr>
+        <tr><td>6</td><td>9500</td></tr>
+        <tr><td>7</td><td>12500</td></tr>
+        <tr><td>8</td><td>16000</td></tr>
+        <tr><td>9</td><td>19800</td></tr>
+        <tr><td>10</td><td>24000</td></tr>
+        <tr><td>11</td><td>28500</td></tr>
+        <tr><td>12</td><td>33400</td></tr>
+        <tr><td>13</td><td>38700</td></tr>
+        <tr><td>14</td><td>44200</td></tr>
+        <tr><td>15</td><td>50200</td></tr>
+        <tr><td>16</td><td>56400</td></tr>
+        <tr><td>17</td><td>63000</td></tr>
+        <tr><td>18</td><td>69900</td></tr>
+        <tr><td>19</td><td>77100</td></tr>
+        <tr><td>20</td><td>84700</td></tr>
+        <tr><td>21</td><td>92500</td></tr>
+        <tr><td>22</td><td>100700</td></tr>
+        <tr><td>23</td><td>109200</td></tr>
+        <tr><td>24</td><td>118000</td></tr>
+        <tr><td>25</td><td>127100</td></tr>
+        <tr><td>26</td><td>136500</td></tr>
+        <tr><td>27</td><td>146200</td></tr>
+        <tr><td>28</td><td>156200</td></tr>
+        <tr><td>29</td><td>166500</td></tr>
+        <tr><td>30</td><td>177100</td></tr>
+        <tr><td>31</td><td>188000</td></tr>
+        <tr><td>32</td><td>199200</td></tr>
+        <tr><td>33</td><td>210700</td></tr>
+        <tr><td>34</td><td>222400</td></tr>
+        <tr><td>35</td><td>234500</td></tr>
+        <tr><td>36</td><td>246800</td></tr>
+        <tr><td>37</td><td>259400</td></tr>
+        <tr><td>38</td><td>272300</td></tr>
+        <tr><td>39</td><td>285500</td></tr>
+        <tr><td>40</td><td>299000</td></tr>
+        <tr><td>41</td><td>312700</td></tr>
+        <tr><td>42</td><td>326800</td></tr>
+        <tr><td>43</td><td>341000</td></tr>
+        <tr><td>44</td><td>355600</td></tr>
+        <tr><td>45</td><td>370500</td></tr>
+        <tr><td>46</td><td>385600</td></tr>
+        <tr><td>47</td><td>401000</td></tr>
+        <tr><td>48</td><td>416600</td></tr>
+        <tr><td>49</td><td>432600</td></tr>
+        <tr><td>50</td><td>448800</td></tr>
+        <tr><td>51</td><td>465200</td></tr>
+        <tr><td>52</td><td>482000</td></tr>
+        <tr><td>53</td><td>499000</td></tr>
+        <tr><td>54</td><td>516300</td></tr>
+        <tr><td>55</td><td>533800</td></tr>
+        <tr><td>56</td><td>551600</td></tr>
+        <tr><td>57</td><td>569600</td></tr>
+        <tr><td>58</td><td>588000</td></tr>
+        <tr><td>59</td><td>606500</td></tr>
+        <tr><td>60</td><td>625400</td></tr>
+        <tr><td>61</td><td>644500</td></tr>
+        <tr><td>62</td><td>663800</td></tr>
+        <tr><td>63</td><td>683400</td></tr>
+        <tr><td>64</td><td>703300</td></tr>
+        <tr><td>65</td><td>723400</td></tr>
+        <tr><td>66</td><td>743800</td></tr>
+        <tr><td>67</td><td>764500</td></tr>
+        <tr><td>68</td><td>785400</td></tr>
+        <tr><td>69</td><td>806500</td></tr>
+        <tr><td>70</td><td>827900</td></tr>
+        <tr><td>71</td><td>849600</td></tr>
+        <tr><td>72</td><td>871500</td></tr>
+        <tr><td>73</td><td>893600</td></tr>
+        <tr><td>74</td><td>916000</td></tr>
+        <tr><td>75</td><td>938700</td></tr>
+        <tr><td>76</td><td>961600</td></tr>
+        <tr><td>77</td><td>984700</td></tr>
+        <tr><td>78</td><td>1008100</td></tr>
+        <tr><td>79</td><td>1031800</td></tr>
+        <tr><td>80</td><td>1055700</td></tr>
+        <tr><td>81</td><td>1079800</td></tr>
+        <tr><td>82</td><td>1104200</td></tr>
+        <tr><td>83</td><td>1128800</td></tr>
+        <tr><td>84</td><td>1153700</td></tr>
+        <tr><td>85</td><td>1178800</td></tr>
+        <tr><td>86</td><td>1204200</td></tr>
+        <tr><td>87</td><td>1229800</td></tr>
+        <tr><td>88</td><td>1255600</td></tr>
+        <tr><td>89</td><td>1281700</td></tr>
+        <tr><td>90</td><td>1308100</td></tr>
+        <tr><td>91</td><td>1334600</td></tr>
+        <tr><td>92</td><td>1361400</td></tr>
+        <tr><td>93</td><td>1388500</td></tr>
+        <tr><td>94</td><td>1415800</td></tr>
+        <tr><td>95</td><td>1443300</td></tr>
+        <tr><td>96</td><td>1471100</td></tr>
+        <tr><td>97</td><td>1499100</td></tr>
+        <tr><td>98</td><td>1527300</td></tr>
+        <tr><td>99</td><td>1555800</td></tr>
+        <tr><td>100</td><td>1584350</td></tr>
+    </table>
+</details>
 
 ### `Maps.json`
 
