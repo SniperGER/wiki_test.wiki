@@ -43,7 +43,7 @@ New-SelfSignedCertificate –Subject example.com -NotAfter (Get-Date).AddDays(36
 
 Again, replace `example.com` with your desired domain or IP address, or change the expiry date by adjusting the `-NotAfter` parameter.
 
-> :information_sources: If you have set `Hostname` in `Paradise.Settings.WebServices.xml`, please note that the hostname in your SSL certificate (`CN=...`) **MUST** match the value of this key!
+> :information_source: If you have set `Hostname` in `Paradise.Settings.WebServices.xml`, please note that the hostname in your SSL certificate (`CN=...`) **MUST** match the value of this key!
 
 ### Let's Encrypt
 Let's Encrypt provides SSL certificates for free. The only "downside" is that it needs to be renewed every ~90 days, and you need a web server on port 80 that can be reached via a domain.  
@@ -52,7 +52,7 @@ For instructions on how to get a certificate from Let's Encrypt, please refer to
 
 ## Setting up Paradise for SSL
 
-> :information_sources: If you're dealing with more than one certificate, please try to avoid duplicate friendly names. If there is more than certificate with the same friendly name, the Paradise Web Services will fail to launch.
+> :information_source: If you're dealing with more than one certificate, please try to avoid duplicate friendly names. If there is more than certificate with the same friendly name, the Paradise Web Services will fail to launch.
 
 After importing your certificate into the Windows Certificate Store, it needs to be bound to the ports you're using for the Paradise Web Services. If you're familiar with the command line, this can be done by using [`netsh`](https://docs.microsoft.com/en-us/dotnet/framework/wcf/feature-details/how-to-configure-a-port-with-an-ssl-certificate?redirectedfrom=MSDN). If not, there is a little tool called [HttpConfig](http://www.stevestechspot.com/default.aspx) which makes binding certificates [super easy, barely an inconvenience](https://www.youtube.com/watch?v=NtH-HhaLw-Q).
 
