@@ -11,8 +11,8 @@
 * [[Server Configuration|ServerConfiguration]]
     * [[Service Configuration|ServerServiceConfiguration]]
     * [[HTTPS/SSL|ServerSSLSetup]]
-    * [Automatic Client Updates]()
-    * [Setting up Multi-Server]()
+    * [[Automatic Client Updates|ServerAutoUpdates]]
+    * [[Setting up Multi-Server|ServerMultiServerSetup]]
 * [Commands]()
 * [Tray Application]()
 * [Discord Bot Integration]()

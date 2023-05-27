@@ -20,16 +20,16 @@
 
 You are now ready to play UberStrike on the official Paradise server(s)! Just launch the game and enjoy the memories.
 
-### Instructions for SteamOS/Steam Deck (or probably any other Linux client running Steam & Proton)
+### Instructions for SteamOS/Steam Deck
 
 Thanks to the magic of Proton, UberStrike, Paradise and the UniversalUnityPatcher are compatible with SteamOS (including Steam Deck). Though none of them would receive a "Steam Deck Verified" badge due to the extra steps required to set everthing up.  
 For this, you need to have Paradise already extracted to UberStrike's game directory:
 * If installed on your device's main drive: `/home/<username>/.steam/steam/steamapps/common/UberStrike/UberStrike_Data`
 * If installed to an SD Card (eg. Steam Deck): `/var/run/mmcblkp01/steamapps/common/UberStrike/UberStrike_Data`
 
-_Note:_ These instructions have been tested only on Steam Deck. Your mileage may vary with the use of different Linux flavors
+_Note:_ These instructions have been tested only on Steam Deck. Your mileage may vary with the use of different Linux flavors.
 
-To prepare UberStrike on SteamOS, you have two ways:
+To prepare UberStrike on SteamOS, you have two options:
 
 * Patch UberStrike directly on SteamOS through Proton
     * Add the UniversalUnityPatcher as a non Steam game
