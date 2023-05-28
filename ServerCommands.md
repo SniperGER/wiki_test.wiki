@@ -276,6 +276,43 @@ op <cmid> <level>
 Sets a player's current permission level to a higher or lower level. To reset their permissions to default, use the `deop` command instead. Players will need to relaunch their game to get access to extended ingame functionality (such as the "Moderate" menu).
 
 ## `players`
+Lists players.
+
+<table>
+    <tr>
+        <td>Aliases</td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td>Minimum Rank</td>
+        <td><code>Moderator</code></td>
+    </tr>
+</table>
+
+### Usage
+
+```
+players list
+```
+
+Lists players that are currently online.
+
+---
+
+```
+players list-all
+```
+
+Lists all known players.
+
+---
+
+```
+players search <pattern>
+```
+
+Searches a player by name, CMID or Steam ID. Partial matches are supported. Search patterns must contain at least 3 characters.
+
 ## `points`
 Adds or removes points from a player's wallet.
 
