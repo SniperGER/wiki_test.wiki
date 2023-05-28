@@ -118,6 +118,110 @@ deop <cmid>
 If a player's current permission level is any other than `Default`, it will be reset to `Default` again. While the player might still see ingame functionality that came with the previous permission level, these features will no longer work for the player. The next time this player launches the game, all visual hints of this extended functionality will be gone.
 
 ## `inventory`
+Adds or removes items from a player's inventory.
+
+<table>
+    <tr>
+        <td>Aliases</td>
+        <td><code>inv</code></td>
+    </tr>
+    <tr>
+        <td>Minimum Rank</td>
+        <td><code>SeniorModerator</code></td>
+    </tr>
+</table>
+
+### Usage
+
+```
+inventory give <cmid> <item>
+```
+
+An item with the ID `item` will be added to the inventory of player `cmid`. Players currently ingame will need to click "Refresh" in the shop or relaunch their game to see the changes.
+
+---
+
+```
+inventory give <cmid> <item>
+```
+
+An item with the ID `item` will be added to the inventory of player `cmid` if it's not in their inventory already.  
+Players currently ingame will need to click "Refresh" in the shop or relaunch their game to see the changes.
+
+---
+
+```
+inventory take <cmid> <item>
+```
+
+An item with the ID `item` will be removed from the inventory of player `cmid` if it's currently in their inventory. If they have it in the current loadout, the item will be removed from there too.  
+Players currently ingame will need to click "Refresh" in the shop or relaunch their game to see the changes.
+
+---
+
+```
+inventory set <cmid> <slot> <item>
+```
+
+Sets a specific slot `slot` to an item with the ID `item` in the inventory of player `cmid`. The item to be set must be in the inventory of player `cmid`.
+Players currently ingame will need to click "Refresh" in the shop or relaunch their game to see the changes.
+
+<details>
+    <summary>Inventory Slots</summary>
+    <table>
+        <tr>
+        <td>Boots</td>
+    </tr>
+    <tr>
+        <td>Face</td>
+    </tr>
+    <tr>
+        <td>FunctionalItem1</td>
+    </tr>
+    <tr>
+        <td>FunctionalItem2</td>
+    </tr>
+    <tr>
+        <td>FunctionalItem3</td>
+    </tr>
+    <tr>
+        <td>Gloves</td>
+    </tr>
+    <tr>
+        <td>Head</td>
+    </tr>
+    <tr>
+        <td>LowerBody</td>
+    </tr>
+    <tr>
+        <td>MeleeWeapon</td>
+    </tr>
+    <tr>
+        <td>QuickItem1</td>
+    </tr>
+    <tr>
+        <td>QuickItem2</td>
+    </tr>
+    <tr>
+        <td>QuickItem3</td>
+    </tr>
+    <tr>
+        <td>UpperBody</td>
+    </tr>
+    <tr>
+        <td>Weapon1</td>
+    </tr>
+    <tr>
+        <td>Weapon2</td>
+    </tr>
+    <tr>
+        <td>Weapon3</td>
+    </tr>
+    <tr>
+        <td>Webbing</td>
+    </tr>
+</details>
+
 ## `op`
 Sets a user's permission level.
 
@@ -136,27 +240,27 @@ Sets a user's permission level.
     <summary>Valid permission levels</summary>
     <table>
         <tr>
-            <td><code>Default</code></td>
+            <td>Default</td>
             <td><code>0</code></td>
         </tr>
         <tr>
-            <td><code>QA</code></td>
+            <td>QA</td>
             <td><code>3</code></td>
         </tr>
         <tr>
-            <td><code>Moderator</code></td>
+            <td>Moderator</td>
             <td><code>4</code></td>
         </tr>
         <tr>
-            <td><code>SeniorQA</code></td>
+            <td>SeniorQA</td>
             <td><code>6</code></td>
         </tr>
         <tr>
-            <td><code>SeniorModerator</code></td>
+            <td>SeniorModerator</td>
             <td><code>7</code></td>
         </tr>
         <tr>
-            <td><code>Admin</code></td>
+            <td>Admin</td>
             <td><code>10</code></td>
         </tr>
     </table>
