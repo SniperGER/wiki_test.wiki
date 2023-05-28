@@ -29,7 +29,7 @@
                 * UnityEngine.dll
 * Copy the contents of `<path to Photon>/Photon-OnPremise-Server-SDK_v4-0-29-11263/deploy/bin_Win64/` into the `photon` directory.
     * If you're running a 32-bit system, copy the contents of `bin_Win32` instead.
-    * _Optional_: If you have a Photon license, you may copy it into the `photon` directory. If you do not add any license, you will be limited to 20 concurrent players.
+    * _Optional_: If you have a Photon license, you may copy it into the `photon` directory. If you do not add any license, you will be limited to 20 CCU, which is effectively 10 players as each player requires a connection to both the Comm and the Game server.
 * Copy the `PhotonServer.config` from Paradise into the `photon` directory, overwriting the existing file if it asks you to.
 * Run `Paradise.WebServices\Paradise.WebServices.exe`
     * As a console application: Run the executable without any launch parameters
@@ -47,7 +47,7 @@ Open **Windows Defender Firewall with Advanced Security**, select **Inbound Rule
 For TCP Connections:
 * Rule Type: Port
 * Protocol: TCP
-* Specific local ports: `8080, 8081` (or substitute with the ports you're using for `Paradise.WebServices`)
+* Specific local ports: `8080, 8081, 8082` (or substitute with the ports you're using for `Paradise.WebServices`)
 * Allow the connection
 * Profile: `Private` & `Public`
 * Name: `Paradise.WebServices` or any other name, description is optional
