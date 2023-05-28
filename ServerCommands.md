@@ -346,6 +346,35 @@ points remove <cmid> <amount>
 `amount` points will be removed from the wallet of the player with the CMID `cmid`.
 
 ## `rooms`
+List and manage game rooms.
+
+<table>
+    <tr>
+        <td>Aliases</td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td>Minimum Rank</td>
+        <td><code>Moderator</code></td>
+    </tr>
+</table>
+
+### Usage
+
+```
+rooms list
+```
+
+List all rooms that are currently open.
+
+---
+
+```
+rooms close <roomId>
+```
+
+Closes an open room `roomId` if it exists.
+
 ## `server`
 ## `service`
 ## `unban`
@@ -371,3 +400,33 @@ unban <cmid>
 If a player with the CMID `cmid` is currently banned (that is, the ban expiry time is still in the future), the ban will be removed from the database and the player can connect to the server again.
 
 ## `xp`
+Increases or decreases a player's level.
+
+<table>
+    <tr>
+        <td>Aliases</td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td>Minimum Rank</td>
+        <td><code>Moderator</code></td>
+    </tr>
+</table>
+
+### Usage
+
+```
+xp give <cmid> <amount>
+```
+
+Adds the specified amount of experience to increase a player's level.  
+Players currently ingame will need to finish a game round or relaunch their game to see the changes.
+
+---
+
+```
+xp take <cmid> <amount>
+```
+
+Removes the specified amount of experience to decrease a player's level.  
+Players currently ingame will need to finish a game round or relaunch their game to see the changes.
