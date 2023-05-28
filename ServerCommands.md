@@ -376,7 +376,97 @@ rooms close <roomId>
 Closes an open room `roomId` if it exists.
 
 ## `server`
+Manage server credentials.
+
+<table>
+    <tr>
+        <td>Aliases</td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td>Minimum Rank</td>
+        <td><code>Admin</code></td>
+    </tr>
+</table>
+
+### Usage
+
+```
+server generate
+```
+
+Generates credentials for a new server. Required if you want to have a multi-server setup. See [[Setting up Multi-Server|ServerMultiServerSetup]] for more information.
+
 ## `service`
+Allows starting and stopping of services.
+
+<table>
+    <tr>
+        <td>Aliases</td>
+        <td><code>svc</code></td>
+    </tr>
+    <tr>
+        <td>Minimum Rank</td>
+        <td><code>Admin</code></td>
+    </tr>
+</table>
+
+### Usage
+
+```
+service status
+```
+
+Display the current status of all known services.
+
+---
+
+```
+service start <name>
+```
+
+Attempts to start a service named `name`.
+
+---
+
+```
+service stop <name>
+```
+
+Stops a service named `name`.
+
+---
+
+```
+service restart <name>
+```
+
+Restarts a service named `name`.
+
+---
+
+```
+service start-all
+```
+
+Attempts to start all known services.
+
+---
+
+```
+service stop-all
+```
+
+Stops all known services.
+
+---
+
+```
+service restart-all
+```
+
+Restarts all known services.
+
 ## `unban`
 Unbans a player.
 
