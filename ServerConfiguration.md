@@ -8,7 +8,7 @@ If you're looking for individual service configuration files, see [[Service Conf
 
 Key                  | Type       | Default                                 | Description
 ---                  | ---        | ---                                     | ---
-EnableSSL            | `boolean`  | `false`                                 | Controls the usage of SSL. See [HTTPS/SSL]() for instructions on how to set up SSL for your server.
+EnableSSL            | `boolean`  | `false`                                 | Controls the usage of SSL. See [[HTTPS/SSL|ServerSSLSetup]] for instructions on how to set up SSL for your server.
 SSLCertificateName   | `string`   |                                         | Sets the friendly name of the SSL certificate to use. The friendly name must be unique or else the server will fail to start.
 Hostname             | `string`   | `localhost`                             | Sets the hostname that Web Services are listening on. Can also be an IP address or FQDN.
 WebServicePort       | `int`      | `8080`                                  | Sets the port that Web Services are listening on. Allowed values are `1024`-`65535`.
@@ -16,7 +16,7 @@ WebServicePrefix     | `string`   | `UberStrike.DataCenter.WebService.CWS.` | Th
 WebServiceSuffix     | `string`   | `Contract.svc`                          | The suffix used for web service names.
 FileServerPort       | `int`      | `8081`                                  | Sets the port that File Server listening on. Allowed values are `1024`-`65535`.
 FileServerRoot       | `string`   | `wwwroot`                               | Sets the path of the File Server root directory, relative to `Paradise.WebServices.exe`
-TCPCommPort          | `int`      | `8082`                                  | Sets the port of the TCP socket listener used for multi-server communication (see [Setting up Multi-Server]()). Allowed values are `1024`-`65535`.
+TCPCommPort          | `int`      | `8082`                                  | Sets the port of the TCP socket listener used for multi-server communication (see [[Setting up Multi-Server|ServerMultiServerSetup]]). Allowed values are `1024`-`65535`.
 EncryptionInitVector | `string`   |                                         | Sets the IV for the Rijndael encryption.
 EncryptionPassPhrase | `string`   |                                         | Sets the passphrase for the Rijndael encryption.
 ServerPassPhrases    | `string[]` | `[]`                                    | List of passphrases per server ID. Each entry has an `Id` attribute uniquely identifying each Realtime server that is allowed to connect to this master server.
@@ -153,4 +153,4 @@ HeartbeatTimeout | `int` | `5` | The timeout after which a client is disconnecte
 
 ### Composite/Junk Hashes
 
-Unlike previous versions of Paradise, Composite and Junk hashes, used by [`uberdaemon`]() and [`uberheartbeat`]() respectively, are stored in simple text files alongside the Realtime server binaries. These files are constantly being watched for changes, so that hash verification can always use up to date hash values. Just put each Composite (allowed) and Junk (disallowed) hash on a separate line.
+Unlike previous versions of Paradise, Composite and Junk hashes, used by [[`uberdaemon`|uberdaemon]] and [[`uberheartbeat`|uberheartbeat]] respectively, are stored in simple text files alongside the Realtime server binaries. These files are constantly being watched for changes, so that hash verification can always use up to date hash values. Just put each Composite (allowed) and Junk (disallowed) hash on a separate line.

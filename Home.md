@@ -6,7 +6,7 @@ Welcome to the Paradise Wiki! This wiki contains all the information you need to
 
 If you just want to play the game again, [[download UberStrike|ClientDownloadingUberStrike]] and read the [[Client Installation instructions|ClientInstallingParadise]].
 
-If you're interested in hosting your own server, check out the instructions on [[how to host a server|ServerInstallation]].  
+If you're interested in hosting your own server, check out the instructions on [[how to host a server|ServerSetup]].  
 Looking to get your server added to the official Paradise server list? Please [contact us](https://twitter.com/festivaldev).  
 > :information_source: If you're promoting a random Discord server, you're not entitled to be selected.
 

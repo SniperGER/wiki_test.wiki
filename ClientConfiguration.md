@@ -4,7 +4,7 @@ You should only ever need to edit this config file if you intend to play on any 
 
 **Key**                   | **Type**  | **Default**                                  | **Description**
 ---                       | ---       | ---                                          | ---
-EnableDiscordRichPresence | `boolean` | `true`                                       | Toggles [Discord Rich Presence]() integration within UberStrike.
+EnableDiscordRichPresence | `boolean` | `true`                                       | Toggles [[Discord Rich Presence|ClientDiscordRPC]] integration within UberStrike.
 WebServiceBaseUrl         | `string`  | `https://paradise.festival.tf:5053/2.0/`     | The URL for the client to connect to the Web Services.<br>If connecting to a server other than `localhost`, you need to enter its IP or FQDN, followed by the port and the API Level (`1.0.1 → 4.3.8/4.3.9`, `1.0.2 → 4.3.10.1`, `2.0 → 4.7.1`)
 WebServicePrefix          | `string`  | `UberStrike.DataCenter.WebService.CWS.`      | The prefix used for web service names.
 WebServiceSuffix          | `string`  | `Contract.svc`                               | The suffix used for web service names.

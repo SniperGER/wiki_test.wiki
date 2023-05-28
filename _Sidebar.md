@@ -16,6 +16,7 @@
 * [[Commands|ServerCommands]]
 * [Tray Application]()
 * [Discord Bot Integration]()
+* [Legacy Support]()
 
 ***
 
