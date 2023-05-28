@@ -12,7 +12,7 @@ The following is a list of commands you can execute in the Web Services console,
 ## `inventory`
 
 
-<!-- --> | <!-- -->
+|   |   |
 --- | ---
 Aliases | `test`
 Minimum Rank | `Admin`
