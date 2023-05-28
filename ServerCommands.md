@@ -96,8 +96,80 @@ database reload
 Reloads the current database instance.
 
 ## `deop`
+Resets a user's permission level.
+
+<table>
+    <tr>
+        <td>Aliases</td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td>Minimum Rank</td>
+        <td><code>Admin</code></td>
+    </tr>
+</table>
+
+### Usage
+
+```
+deop <cmid>
+```
+
+If a player's current permission level is any other than `Default`, it will be reset to `Default` again. While the player might still see ingame functionality that came with the previous permission level, these features will no longer work for the player. The next time this player launches the game, all visual hints of this extended functionality will be gone.
+
 ## `inventory`
 ## `op`
+Sets a user's permission level.
+
+<table>
+    <tr>
+        <td>Aliases</td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td>Minimum Rank</td>
+        <td><code>Admin</code></td>
+    </tr>
+</table>
+
+<details>
+    <summary>Valid permission levels</summary>
+    <table>
+        <tr>
+            <td><code>Default</code></td>
+            <td><code>0</code></td>
+        </tr>
+        <tr>
+            <td><code>QA</code></td>
+            <td><code>3</code></td>
+        </tr>
+        <tr>
+            <td><code>Moderator</code></td>
+            <td><code>4</code></td>
+        </tr>
+        <tr>
+            <td><code>SeniorQA</code></td>
+            <td><code>6</code></td>
+        </tr>
+        <tr>
+            <td><code>SeniorModerator</code></td>
+            <td><code>7</code></td>
+        </tr>
+        <tr>
+            <td><code>Admin</code></td>
+            <td><code>10</code></td>
+        </tr>
+    </table>
+</details>
+
+### Usage
+
+```
+op <cmid> <level>
+```
+
+Sets a player's current permission level to a higher or lower level. To reset their permissions to default, use the `deop` command instead. Players will need to relaunch their game to get access to extended ingame functionality (such as the "Moderate" menu).
+
 ## `players`
 ## `points`
 Adds or removes points from a player's wallet.
