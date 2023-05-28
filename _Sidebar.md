@@ -13,7 +13,7 @@
     * [[HTTPS/SSL|ServerSSLSetup]]
     * [[Automatic Client Updates|ServerAutoUpdates]]
     * [[Setting up Multi-Server|ServerMultiServerSetup]]
-* [Commands]()
+* [[Commands|ServerCommands]]
 * [Tray Application]()
 * [Discord Bot Integration]()
 
