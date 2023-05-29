@@ -153,4 +153,4 @@ HeartbeatTimeout | `int` | `5` | The timeout after which a client is disconnecte
 
 ### Composite/Junk Hashes
 
-Unlike previous versions of Paradise, Composite and Junk hashes, used by [[`uberdaemon`|uberdaemon]] and [[`uberheartbeat`|uberheartbeat]] respectively, are stored in simple text files alongside the Realtime server binaries. These files are constantly being watched for changes, so that hash verification can always use up to date hash values. Just put each Composite (allowed) and Junk (disallowed) hash on a separate line.
+Unlike previous versions of Paradise, Composite and Junk hashes, used by [[uberdaemon]] and [[uberheartbeat]] respectively, are stored in simple text files alongside the Realtime server binaries. These files are constantly being watched for changes, so that hash verification can always use up to date hash values. Just put each Composite (allowed) and Junk (disallowed) hash on a separate line.
