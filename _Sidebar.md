@@ -14,7 +14,7 @@
     * [[Automatic Client Updates|ServerAutoUpdates]]
     * [[Setting up Multi-Server|ServerMultiServerSetup]]
 * [[Commands|ServerCommands]]
-* [Tray Application]()
+* [[Tray Application|ServerTrayApplication]]
 * [Discord Bot Integration]()
 * [Legacy Support]()
 
