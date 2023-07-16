@@ -16,7 +16,7 @@
 * [[Commands|ServerCommands]]
 * [[Tray Application|ServerTrayApplication]]
 * [Discord Bot Integration]()
-* [Legacy Support]()
+* [[Legacy Support|ServerLegacySupport]]
 
 ***
 
@@ -33,8 +33,8 @@
 ***
 
 #### Cmune Specialities
-* [uberdaemon]()
-* [uberheartbeat]()
+* [[uberdaemon]]
+* [[uberheartbeat]]
 
 ***
 

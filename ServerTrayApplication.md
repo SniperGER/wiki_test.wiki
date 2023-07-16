@@ -1,6 +1,6 @@
 # Tray Application
 The tray application is used to manage the Web Services running as a Windows service, where obviously no user interface is available.  
-You can use it to start or stop the HTTP server, individual services or manage the database connection in case you need to open the database in [LiteDB Studio](https://github.com/mbdavid/LiteDB.Studio)
+You can use it to start or stop the HTTP server, individual services or manage the database connection in case you need to open the database in [LiteDB Studio](https://github.com/mbdavid/LiteDB.Studio).
 
 ## Starting the Tray Application
 The tray application can be started by launching `Paradise.WebServices.exe` with the `-c` (or `--console`) parameter.  
