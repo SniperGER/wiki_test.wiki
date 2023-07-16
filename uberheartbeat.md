@@ -16,7 +16,7 @@ int32_t I(void) {
 ```
 
 ## "S" Function
-The "S" function checks if a .NET Named Pipe under "\\\\.\\pipe\\cemonodc_pid{PID}" is opened. This corresponds to Cheat Engine opening such a pipe for each process it has been attached to. It then tries to create a HANDLE on that pipe and send a 0, which corresponds to Cheat Engine's "INITMONO" command (see https://github.com/imgits/cheat-engine/blob/master/Cheat%20Engine/MonoDataCollector/MonoDataCollector/PipeServer.h). If that is successful and Cheat Engine reports Mono as initialized, the function returns 0, otherwise 1. The game then sets an internal variable called `m_MonoInitialized` to either `true` or `false` respectively, depending on the return value. This variable controls if the "D" or "C" functions are called by the game at a later point.
+The "S" function checks if a .NET Named Pipe under `\\.\pipe\cemonodc_pid{PID}`` is opened. This corresponds to Cheat Engine opening such a pipe for each process it has been attached to. It then tries to create a HANDLE on that pipe and send a 0, which corresponds to Cheat Engine's "INITMONO" command (see https://github.com/imgits/cheat-engine/blob/master/Cheat%20Engine/MonoDataCollector/MonoDataCollector/PipeServer.h). If that is successful and Cheat Engine reports Mono as initialized, the function returns 0, otherwise 1. The game then sets an internal variable called `m_MonoInitialized` to either `true` or `false` respectively, depending on the return value. This variable controls if the "D" or "C" functions are called by the game at a later point.
 
 ```c
 int32_t S(void) {
