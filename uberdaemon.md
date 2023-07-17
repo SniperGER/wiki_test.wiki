@@ -88,7 +88,7 @@ managed = hash_files([
 ], managed_path)
 ```
 
-The second list contains files for the Mono runtime. These files are platform-specific, so on macOS other files are checked than on Windows.
+The second list contains files for the Mono runtime. Because these files are platform-specific, `uberdaemon` checks diiferent files on Windows and macOS:
 
 ```python
 if os == 1:
@@ -114,7 +114,7 @@ full = ''.join([x[1] for x in managed + mono])
 common = to_sha(full)
 ```
 
-The Salt hash is a SHA256 hash of 8 different strings (probably also hashes of some sort) joined to a single string:
+The Salt hash is a SHA256 hash of what appears to be 8 individual strings joined to a single string. This might be caused due to disassembly or previous obfuscation and could have been a single string in the first place.
 
 ```python
 # Salt hash

@@ -16,7 +16,7 @@ int32_t I(void) {
 ```
 
 ## "S" Function
-The "S" function checks if a .NET Named Pipe under `\\.\pipe\cemonodc_pid{PID}` is opened. This corresponds to Cheat Engine opening such a pipe for each process it has been attached to. It then tries to create a HANDLE on that pipe and send a 0, which corresponds to Cheat Engine's "INITMONO" command (see https://github.com/imgits/cheat-engine/blob/master/Cheat%20Engine/MonoDataCollector/MonoDataCollector/PipeServer.h). If that is successful and Cheat Engine reports Mono as initialized, the function returns 0, otherwise 1. The game then sets an internal variable called `m_MonoInitialized` to either `true` or `false` respectively, depending on the return value. This variable controls if the "D" or "C" functions are called by the game at a later point.
+The "S" function checks if a .NET Named Pipe under `\\.\pipe\cemonodc_pid{PID}` (`{PID}` being the process ID of UberStrike) is opened by trying to open a new pipe with the same name. This corresponds to Cheat Engine opening such a pipe for each process it has been attached to. It then tries to create a HANDLE on that pipe and send a 0, which corresponds to Cheat Engine's "INITMONO" command (see https://github.com/imgits/cheat-engine/blob/master/Cheat%20Engine/MonoDataCollector/MonoDataCollector/PipeServer.h). If that is successful and Cheat Engine reports Mono as initialized, the function returns 0, otherwise 1. The game then sets an internal variable called `m_MonoInitialized` to either `true` or `false` respectively, depending on the return value. This variable controls if the "D" or "C" functions are called by the game at a later point.
 
 ```c
 int32_t S(void) {
@@ -43,12 +43,12 @@ int32_t S(void) {
 ```
 
 ## "D" Function
-The "D" function is called by the game when it is about to quit (see Unity's MonoBehaviour.OnApplicationQuit). It writes an Cheat Engine's "TERMINATE" command to the pipe (if it's open). According to daniel_crime's tests, it caused the CE pipe to hang indefinitely.
+The "D" function is called by the game when it is about to quit (see Unity's MonoBehaviour.OnApplicationQuit). It writes Cheat Engine's "TERMINATE" command to the pipe (if it's open). According to daniel_crime's tests, it caused the CE pipe to hang indefinitely.
 
 > D - Tries to write to cemonodc pipe which causes it to indefinitely hang (According to docs it waits until it gets a connection it can write to) which explains why everything broke when I called it  
 – daniel_crime, April 04 2023
 
-The function returns 0 if it successfully wrote to the pipe and 1 if it didn't.
+Even though it is included in the code, the function will not return 0 (or anything else) due to it constantly waiting for a connection.
 
 ```c
 int32_t D(void) {
@@ -65,8 +65,9 @@ int32_t D(void) {
 ```
 
 ## "C" Function
-_Note: This section in particular is incomplete due to the sheer size of the reverse-engineered pseudocode._
+_Note: This section in particular is incomplete due to the reverse-engineered pseudocode being filled with a huge amount of junk code. Cleaning this mess will probably take a long time, and as this process moves on, more and more about the functionality of `uberheartbeat` is uncovered._
 
 The "C" function does some very weird stuff. According to daniel_crime, it iterates over each open window and checks their names. It also lists each assembly loaded into the main UberStrike process, and then concats each name into a long string which is then used to create a hash that is sent to the Game server a player is currently connected to.
 
-If a debugger is attached to UberStrike, the previously mentioned Cheat Engine pipe is open, window titles match a certain (still unknown) pattern or Mono isn't loaded, `uberheartbeat` generates a static hash that is considered by the Realtime server as a "Junk" hash. If such a hash is sent to the server, the player's connection is probably being terminated or the game is closed.
+If the previously mentioned Cheat Engine pipe is open, window titles match a certain (still unknown) pattern or Mono isn't loaded, `uberheartbeat` generates a static hash that is considered by the Realtime server as a "Junk" hash. If such a hash is sent to the server, the player's connection is probably being terminated or the game is force-closed by the server.  
+Additionally, attaching a debugger to UberStrike while `uberheartbeat` is active, it will cause the game to either hang or exit.
