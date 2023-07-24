@@ -20,42 +20,10 @@ Bans a player for a specified duration.
 
 ### Usage
 ```
-ban <cmid> <duration> <reason>
+ban <name> <duration> <reason>
 ```
 
-The player with the CMID `cmid` will be banned for `duration` minutes. If `duration` is 0, the player will be permanently banned. If `reason` is specified, it will be shown on the player's screen, alongside when the ban will expire. The player will also be disconnected from any Realtime server immediately.
-
-## `credits`
-Adds or removes credits from a player's wallet.
-
-> :information source: Credits are the ex-premium currency that players could only earn by spending real money (or, in earlier versions of UberStrike, watching ads)
-
-<table>
-    <tr>
-        <td>Aliases</td>
-        <td>-</td>
-    </tr>
-    <tr>
-        <td>Minimum Rank</td>
-        <td><code>Moderator</code></td>
-    </tr>
-</table>
-
-### Usage
-
-```
-credits add <cmid> <amount>
-```
-
-`amount` credits will be added to the wallet of the player with the CMID `cmid`.
-
----
-
-```
-credits remove <cmid> <amount>
-```
-
-`amount` credits will be removed from the wallet of the player with the CMID `cmid`.
+The player with the username `name` will be banned for `duration` minutes. If `duration` is 0, the player will be permanently banned. If `reason` is specified, it will be shown on the player's screen, alongside when the ban will expire. The player will also be disconnected from any Realtime server immediately.
 
 ## `database`
 Controls the LiteDB database instance.
@@ -112,7 +80,7 @@ Resets a user's permission level.
 ### Usage
 
 ```
-deop <cmid>
+deop <name>
 ```
 
 If a player's current permission level is any other than `Default`, it will be reset to `Default` again. While the player might still see ingame functionality that came with the previous permission level, these features will no longer work for the player. The next time this player launches the game, all visual hints of this extended functionality will be gone.
@@ -134,36 +102,36 @@ Adds or removes items from a player's inventory.
 ### Usage
 
 ```
-inventory give <cmid> <item>
+inventory give <name> <item>
 ```
 
-An item with the ID `item` will be added to the inventory of player `cmid`. Players currently ingame will need to click "Refresh" in the shop or relaunch their game to see the changes.
+An item with the ID `item` will be added to the inventory of player `name`. Players currently ingame will need to click "Refresh" in the shop or relaunch their game to see the changes.
 
 ---
 
 ```
-inventory give <cmid> <item>
+inventory give <name> <item>
 ```
 
-An item with the ID `item` will be added to the inventory of player `cmid` if it's not in their inventory already.  
+An item with the ID `item` will be added to the inventory of player `name` if it's not in their inventory already.  
 Players currently ingame will need to click "Refresh" in the shop or relaunch their game to see the changes.
 
 ---
 
 ```
-inventory take <cmid> <item>
+inventory take <name> <item>
 ```
 
-An item with the ID `item` will be removed from the inventory of player `cmid` if it's currently in their inventory. If they have it in the current loadout, the item will be removed from there too.  
+An item with the ID `item` will be removed from the inventory of player `name` if it's currently in their inventory. If they have it in the current loadout, the item will be removed from there too.  
 Players currently ingame will need to click "Refresh" in the shop or relaunch their game to see the changes.
 
 ---
 
 ```
-inventory set <cmid> <slot> <item>
+inventory set <name> <slot> <item>
 ```
 
-Sets a specific slot `slot` to an item with the ID `item` in the inventory of player `cmid`. The item to be set must be in the inventory of player `cmid`.
+Sets a specific slot `slot` to an item with the ID `item` in the inventory of player `name`. The item to be set must be in the inventory of player `name`.
 Players currently ingame will need to click "Refresh" in the shop or relaunch their game to see the changes.
 
 <details>
@@ -270,7 +238,7 @@ Sets a user's permission level.
 ### Usage
 
 ```
-op <cmid> <level>
+op <name> <level>
 ```
 
 Sets a player's current permission level to a higher or lower level. To reset their permissions to default, use the `deop` command instead. Players will need to relaunch their game to get access to extended ingame functionality (such as the "Moderate" menu).
@@ -311,39 +279,7 @@ Lists all known players.
 players search <pattern>
 ```
 
-Searches a player by name, CMID or Steam ID. Partial matches are supported. Search patterns must contain at least 3 characters.
-
-## `points`
-Adds or removes points from a player's wallet.
-
-> :information_source: Points are the common ingame currency players can receive by playing.
-
-<table>
-    <tr>
-        <td>Aliases</td>
-        <td>-</td>
-    </tr>
-    <tr>
-        <td>Minimum Rank</td>
-        <td><code>Moderator</code></td>
-    </tr>
-</table>
-
-### Usage
-
-```
-points add <cmid> <amount>
-```
-
-`amount` points will be added to the wallet of the player with the CMID `cmid`.
-
----
-
-```
-points remove <cmid> <amount>
-```
-
-`amount` points will be removed from the wallet of the player with the CMID `cmid`.
+Searches a player by name, Cmid or Steam ID. Partial matches are supported. Search patterns must contain at least 3 characters.
 
 ## `rooms`
 List and manage game rooms.
@@ -484,10 +420,69 @@ Unbans a player.
 ### Usage
 
 ```
-unban <cmid>
+unban <name>
 ```
 
-If a player with the CMID `cmid` is currently banned (that is, the ban expiry time is still in the future), the ban will be removed from the database and the player can connect to the server again.
+If a player with the username `name` is currently banned (that is, the ban expiry time is still in the future), the ban will be removed from the database and the player can connect to the server again.
+
+## `wallet`
+Manages credits and points in a player's wallet.
+
+<table>
+    <tr>
+        <td>Aliases</td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td>Minimum Rank</td>
+        <td><code>Moderator</code></td>
+    </tr>
+</table>
+
+### Usage
+#### Wallet Info
+
+```
+wallet info <name>
+```
+
+Shows the current status of a player's wallet.
+
+#### Credits
+
+> :information source: Credits are the ex-premium currency that players could only earn by spending real money (or, in earlier versions of UberStrike, watching ads)
+
+```
+wallet credits add <name> <amount>
+```
+
+`amount` credits will be added to the wallet of the player with the username `name`.
+
+---
+
+```
+wallet credits remove <name> <amount>
+```
+
+`amount` credits will be removed from the wallet of the player with the username `name`.
+
+#### Points
+
+> :information_source: Points are the common ingame currency players can receive by playing.
+
+```
+wallet points add <name> <amount>
+```
+
+`amount` points will be added to the wallet of the player with the username `name`.
+
+---
+
+```
+wallet points remove <name> <amount>
+```
+
+`amount` points will be removed from the wallet of the player with the username `name`.
 
 ## `xp`
 Increases or decreases a player's level.
@@ -506,7 +501,7 @@ Increases or decreases a player's level.
 ### Usage
 
 ```
-xp give <cmid> <amount>
+xp give <name> <amount>
 ```
 
 Adds the specified amount of experience to increase a player's level.  
@@ -515,7 +510,7 @@ Players currently ingame will need to finish a game round or relaunch their game
 ---
 
 ```
-xp take <cmid> <amount>
+xp take <name> <amount>
 ```
 
 Removes the specified amount of experience to decrease a player's level.  

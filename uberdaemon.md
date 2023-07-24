@@ -188,4 +188,4 @@ YamlDotNet.dll
 For improved compatibility, Paradise stores Composite hashes for both the Cmune build of `uberdaemon` and the build included in Paradise on the server.
 
 ### Building `uberdaemon`
-To build the custom implementation of `uberdaemon` for Paradise, you'll need a version of Go that still includes support for 32-bit macOS binaries (<= 1.14.5). Just run the build script for your desired platform (`win`/`mac`) and architecture (`x86`/`x64`). The compiled executables will be located in `build`.
+To build the custom implementation of `uberdaemon` for Paradise, you'll need a version of Go that still includes support for 32-bit macOS binaries (<= 1.14.15). Just run the build script for your desired platform (`win`/`mac`) and architecture (`x86`/`x64`). The compiled executables will be located in `build`.
