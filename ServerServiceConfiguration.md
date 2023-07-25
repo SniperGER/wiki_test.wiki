@@ -86,12 +86,12 @@ Also, huge thanks to [@jonaszadach](https://github.com/jonaszadach) for completi
 | Description | `string` | The map's description, shown when selecting a map for a new match. You can put some map lore in here or just describe the map layout in general, it's up to you. |
 | SceneName | `string` | The name of the scene to load when selecting this map. The scene name is the file name - not the name of a scene's root node - of a scene created using Unity. |
 | MapId | `int` | A unique internal identifier used by UberStrike to link maps to their respective definition. |
-| Settings | `Dictionary<string, int>` | A dictionary containing the gamemode-specific settings for a map, per gamemode (see [#gamemode-settings}) |
+| Settings | `Dictionary<string, int>` | A dictionary containing the gamemode-specific settings for a map, per gamemode (see [#gamemode-settings]) |
 
 #### Gamemode Settings
 
 Each gamemode has it's own settings for each map. If a map doesn't include settings for a specific gamemode, the game creation screen will not allow you to start a game with this gamemode.  
-Gamemode can either be `1` (Deathmatch), `2` (Team Deathmatch) or `3` (Team Elimination, currently unavailable).
+Gamemode can either be `1` (Deathmatch), `2` (Team Deathmatch) or `3` (Team Elimination).
 
 | Key | Type | Default | Description |
 |---|---|---|---|
@@ -352,7 +352,7 @@ In addition to the basic item structure, Quick Items have the following properti
 | PrefabName | `string` | The name of the prefab to use (includes models, materials, animations, etc-.) |
 | CustomProperties | `Dictionary>CustomProperty, int>` | Custom properties to add to this item. Used for total available amount of Spring Grenades (`Amount`) and time required to recharge (`RechargeTime`) |
 
-[[List of prefabs|Prefabs]
+[[List of Prefabs|Prefabs]]
 
 #### Weapons
 In addition to the basic item structure, Weapon Items have the following properties:

@@ -1,7 +1,7 @@
 # Installing Paradise
 ## Requirements
 * UberStrike, as described [[here|ClientDownloadingUberStrike]]
-* [UniversalUnityPatcher](https://github.com/festivaldev/UniversalUnityPatcher)
+* [UniversalUnityPatcher](https://github.com/festivaldev/UniversalUnityPatcher/releases/latest)
 
 ## Instructions
 > :information_source: You'll only need to follow these steps once, as the Paradise client has an included update system. If an update should fail, you can still (re-)install Paradise manually.
@@ -9,20 +9,20 @@
 * Download the latest Client release for your platform
     * Windows/macOS: [x86](https://github.com/festivaldev/Paradise/releases/latest/download/Paradise-Client-win32.zip)
     * Support for macOS has not been tested
-* Extract the downloaded Zip file and copy its contents as is into UberStrike's game directory
+* Extract the downloaded `.zip` file and copy its contents as is into UberStrike's game directory
     * Windows: `<path to UberStrike>\UberStrike_Data`
     * macOS: `<path to UberStrike.app>/Contents/Data`
-* Download and run [UniversalUnityPatcher](https://github.com/festivaldev/UniversalUnityPatcher/releases/latest) (Windows only)
+* Download and run UniversalUnityPatcher (Windows only)
 * For **Assembly Directory**, select the `Managed` directory in your UberStrike folder (see above)
 * For **Patch File**, select `Paradise.Patch.xml`, which should be located in the `UberStrike_Data` directory
 * Finally, click **Patch!** and let UniversalUnityPatcher do its magic
-    * While the patcher is designed to work with .NET assemblies on Windows, it should also work with the macOS binaries. However, this has not been tested and is therefore not guaranteed to work
+    * While the patcher is designed to work with .NET assemblies on Windows, it should also work with the macOS binaries. However, this has not been tested and is therefore not guaranteed to work.
 
 You are now ready to play UberStrike on the official Paradise server(s)! Just launch the game and enjoy the memories.
 
 ### Instructions for SteamOS/Steam Deck
 
-Thanks to the magic of Proton, UberStrike, Paradise and the UniversalUnityPatcher are compatible with SteamOS (including Steam Deck). Though none of them would receive a "Steam Deck Verified" badge due to the extra steps required to set everthing up.  
+Thanks to the magic of Proton, UberStrike, Paradise and the UniversalUnityPatcher are compatible with SteamOS (including Steam Deck). Though none of them would receive a "Steam Deck Verified" badge due to the extra steps required to set everthing up, controls designed primarily for keyboard & mouse, etc.  
 For this, you need to have Paradise already extracted to UberStrike's game directory:
 * If installed on your device's main drive: `/home/<username>/.steam/steam/steamapps/common/UberStrike/UberStrike_Data`
 * If installed to an SD Card (eg. Steam Deck): `/var/run/mmcblkp01/steamapps/common/UberStrike/UberStrike_Data`

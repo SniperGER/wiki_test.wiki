@@ -4,6 +4,21 @@ The following is a list of commands you can execute in the Web Services console,
 
 > :information_source: The minimum required rank of each command is only used if the command is executed from outside the Web Services console.
 
+Some commands take a username as a parameter. Usernames are case-insensitive and can be just a part of a player's name (like `exam` for `ExamplePlayer`). Be sure to run critical commands with usernames as precisely as possible. You may not want to ban an innocent player by accident.
+
+- [`ban`](#ban)
+- [`database`](#database)
+- [`deop`](#deop)
+- [`inventory`](#inventory)
+- [`op`](#op)
+- [`players`](#players)
+- [`rooms`](#rooms)
+- [`server`](#server)
+- [`service`](#service)
+- [`unban`](#unban)
+- [`wallet`](#wallet)
+- [`xp`](#xp)
+
 ## `ban`
 Bans a player for a specified duration.
 

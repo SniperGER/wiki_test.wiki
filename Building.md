@@ -1,6 +1,7 @@
 # Building
 
 > :warning: If you're not a developer and you only want to play UberStrike, you can safely ignore these instructions!
+
 > :information_source: This section is a work in progress. Information presented here may be out of date.
 
 To begin building Paradise and its components, prepare the project as described below:

@@ -1,6 +1,6 @@
 # Downloading UberStrike
 
-As of May 2023, it's still possible to download UberStrike from Steam, although it's not listed on the Store anymore.  
+As of July 2023, it's still possible to download UberStrike from Steam, although it's not listed on the Store anymore.  
 To download UberStrike, you can use either Steam or [DepotDownloader](https://github.com/SteamRE/DepotDownloader).
 
 > :information_source: Paradise only supports the current Steam build of UberStrike (v4.7.1). Basic support for legacy versions (such as v4.3.10.1) is included, but incomplete and unsupported (see [[Legacy Support|ServerLegacySupport]]).
@@ -19,9 +19,9 @@ To download UberStrike, you can use either Steam or [DepotDownloader](https://gi
 ## Using Steam's built-in console
 
 * Open the console
-    * The console can be activated by opening `steam://open/console` in a browser window or "Run" dialog, or by launching Steam with the `-console` parameter
-* Execute the following command: `download_depot 291210 291212 8147831209968313515`
-    * For macOS, type `download_depot 291210 291211 7198107249301931430`
+    * The console can be activated by opening `steam://open/console` in a browser window or Windows "Run" dialog, or by launching Steam with the `-console` parameter
+* Copy and paste the following command and hit Return to execute it: `download_depot 291210 291212 8147831209968313515`
+    * For macOS, use `download_depot 291210 291211 7198107249301931430`
     * If there is an error that you do not own this game (or something along those lines), type `app_license_request 291210` to add UberStrike to your owned games
     * Up-to-date depot manifest IDs can be found on SteamDB: [Windows](https://steamdb.info/depot/291212/manifests/), [macOS](https://steamdb.info/depot/291211/manifests/)
 * Wait for the console to print `Depot download complete`. There is no visible download progress.
@@ -33,9 +33,12 @@ To download UberStrike, you can use either Steam or [DepotDownloader](https://gi
 * Run the following command:
     * Windows: `.\DepotDownloader.exe -app 291210 -depot 291212 -username <user>`
     * macOS: `.\DepotDownloader.exe -app 291210 -depot 291211 -username <user>`
+    * Before the download starts, you will be asked for your password and (if set up) a Steam Guard code
 * The downloaded files are located in `<path to DepotDownloader>\depots\29221x\696170`
 
 ## If you already have UberStrike installed...
 
-... because you have been playing on a different server, right-click on UberStrike in your Steam Library, select Properties → Local Files → Verify integrity of game files. This way you'll undo any previous patching and have clean game files at hand.  
-This will **not** reset your progress on any other server (hopefully), and once you'd like to play on those servers again, verify your game files again, reinstall their patches and you should be good to go.
+... because you have been playing on a different server, you will need to clean your game files first.  
+If the game is actually installed (not just downloaded) via Steam, right-click on UberStrike in your Steam Library, select Properties → Local Files → Verify integrity of game files. Steam will then download clean versions of any files that may have been modified. If you like to do things manually, you can always download a clean copy of the game files as described above and just replace all files in the game directory.  
+
+Getting clean game files is always a first troubleshooting step in case something appears broken on your end. Most of the times it's just easier to reinstall everything than trying to fix broken things. Cleaning the game files will **not** reset your progress on any other server (at least not on Paradise), and once you'd like to play on any server other than Paradise, clean your game files again, reinstall their patches and you should be good to go.

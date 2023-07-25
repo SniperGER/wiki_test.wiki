@@ -41,7 +41,7 @@
 Please note that running the tray application requires Paradise to be already running in either Service or Console mode. See [[Tray Application|ServerTrayApplication]] for more details.
 
 ## Firewall
-If you're wondering why you and anybody else is unable to join your server from the outside, it's probably because of the Firewall, which by defaults blocks incoming connections. To allow players from outside to connect to your Paradise server, you'll need to add two Inbound Rules to your Firewall.  
+If you're wondering why you and anybody else is unable to join your server from the outside, it's probably because of the Firewall, which blocks incoming connections by default. To allow players from outside to connect to your Paradise server, you'll need to add two Inbound Rules to your Firewall.  
 Open **Windows Defender Firewall with Advanced Security**, select **Inbound Rules** and click **New Rule**. You'll need two rules:
 
 For TCP Connections:
@@ -60,7 +60,7 @@ For UDP Connections:
 * Profile: `Private` & `Public`
 * Name: `Paradise.Realtime` or any other name, description is optional
 
-To apply these settings, you may need to temporarily disable the firewall and switch it back on, or alternatively reboot your machine.
+To apply these settings, you may need to temporarily disable the firewall (within both the `Private` and `Public` profiles) and switch it back on again, or alternatively reboot your machine.
 
 ## HTTPS/SSL
 By default, HTTPS support in Paradise is disabled. To ensure the security of your player's data, it is highly recommended to set up SSL for your server. Please see [[HTTPS/SSL|ServerSSLSetup]] for instructions on how to set up SSL.

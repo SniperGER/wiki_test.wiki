@@ -5,7 +5,7 @@ The bot features Chat integration a selected Discord channel and UberStrike's lo
 ## General Setup
 First of all, you'll need a Discord bot and its access token. If you already have a valid access token, you can continue below. If not, follow [these instructions](https://discordnet.dev/guides/getting_started/first-bot.html) to add a bot to your server. Don't worry, you don't need to write any code.
 
-Once you have your access token, make sure the Discord plugin (`<path to Paradise.WebServices>\Plugins\Discord.plugin`) is installed and not blacklisted in `Paradise.Settings.WebServices.xml`.  
+Once you have your access token, make sure the Discord plugin (`<path to Paradise.WebServices>\Plugins\Discord.plugin`) is installed and not blacklisted in `Paradise.Settings.WebServices.xml`, so that it can actually be loaded when starting the Web Services.  
 
 ## Bot Setup
 - Open `Paradise.Settings.Discord.xml`. If it's not in your server directory, grab a fresh copy from the [latest server release](https://github.com/festivaldev/Paradise/releases/latest/download/Paradise-Server-win_x86_64.zip).
@@ -35,4 +35,4 @@ Finally, click on **Copy Webhook URL** and paste that into `WebHookUrl` (replaci
 
 ### Linking Users
 To use some of the features, such as Lobby chat or executing commands, users will need to link their Discord profile with their UberStrike account.  
-To do so, open the UberStrike Lobby chat and send a message just containing `?link`. The server will then respond with a code that you need to send to the Discord bot as a DM. Once that is done, you can use the Lobby chat from within Discord or, if you have proper permissions, send commands to the Paradise server.
+To do so, open the UberStrike Lobby chat and send a message just containing `?link`. The server will then respond with a code visible only to you that you need to send to the Discord bot as a DM. Once that is done, you can use the Lobby chat from within Discord or, if you have proper permissions, send commands to the Paradise server.
