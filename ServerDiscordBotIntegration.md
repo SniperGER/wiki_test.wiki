@@ -8,7 +8,7 @@ First of all, you'll need a Discord bot and its access token. If you already hav
 Once you have your access token, make sure the Discord plugin (`<path to Paradise.WebServices>\Plugins\Discord.plugin`) is installed and not blacklisted in `Paradise.Settings.WebServices.xml`.  
 
 ## Bot Setup
-- Open `Paradise.Settings.Discord.xml`. If it's not in your server directory, grab a fresh copy from the [latest server release]().
+- Open `Paradise.Settings.Discord.xml`. If it's not in your server directory, grab a fresh copy from the [latest server release](https://github.com/festivaldev/Paradise/releases/latest/download/Paradise-Server-win_x86_64.zip).
 - Set `EnableDiscordIntegration` to `true`. If you want to disable the bot again, just set it to `false`.
 - Paste your access token where it says `<!-- Insert Discord Application Token here -->`. Make sure to replace the whole text, but keep the `<Token>` tags. If this is not done correctly, the bot will fail to start.
 

@@ -39,5 +39,5 @@
 ***
 
 #### Other
-* [[`uberstrike://` Protocol|uberstrikeProtocol]]
+* [[uberstrike Protocol|uberstrikeProtocol]]
 * [[List of Prefabs|Prefabs]]

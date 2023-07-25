@@ -28,10 +28,10 @@ The Paradise Web Services are compiled using the `Paradise.WebServices.Services`
 
 If you would like Discord bot integration, you'll also need to build `Paradise.WebServices.Discord`. For barebones legacy support (currently limited to `4.3.10.1`), you'll need to build `Paradise.WebServices.LegacyServices`.
 
-For running the Web Services locally for testing purposes, see [[Server Installation|Installation-Server]].
+For running the Web Services locally for testing purposes, see [[Server Installation|ServerSetup]].
 
 ## Photon Realtime Applications
 
 The Photon Realtime Applications, CommServer (used for communication) and GameServer (the actual gameplay logic), can be compiled by building the `Paradise.Realtime` project located inside the `Realtime` group. The build output will be located in `build\server\Paradise.Realtime\bin`.
 
-For testing, you can install Photon locally by copying it to `build\server\photon`, as described in [[Server Installation|Installation-Server]].
+For testing, you can install Photon locally by copying it to `build\server\photon`, as described in [[Server Installation|ServerSetup]].

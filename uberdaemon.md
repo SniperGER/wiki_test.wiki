@@ -8,7 +8,7 @@ This page aims to explain how `uberdaemon` works, thanks to the hard work of dan
 For the full Python implementation, as well as the customized Go re-implementation for Paradise, see https://github.com/festivaldev/Paradise/tree/new-paradise/uberdaemon.
 
 ## Determining the executable path
-`uberdaemon` starts by getting the executable's working directory, which should be the game's root directory (aka. the parent directory above `UberStrike_Data`), from the launch arguments. The full path to the executable is usually located at index 0.
+`uberdaemon` starts by getting the executable's working directory, which should be the game's root directory (aka. the parent directory above `UberStrike_Data`), from the launch arguments. The full path to the executable is usually located at index 0 inside the list of launch arguments.
 
 ```python
 args = sys.argv
@@ -88,7 +88,7 @@ managed = hash_files([
 ], managed_path)
 ```
 
-The second list contains files for the Mono runtime. Because these files are platform-specific, `uberdaemon` checks diiferent files on Windows and macOS:
+The second list contains files for the Mono runtime. Because these files are platform-specific, `uberdaemon` checks different files on Windows and macOS:
 
 ```python
 if os == 1:

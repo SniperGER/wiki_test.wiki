@@ -450,7 +450,7 @@ Shows the current status of a player's wallet.
 
 #### Credits
 
-> :information source: Credits are the ex-premium currency that players could only earn by spending real money (or, in earlier versions of UberStrike, watching ads)
+> :information_source: Credits are the ex-premium currency that players could only earn by spending real money (or, in earlier versions of UberStrike, watching ads)
 
 ```
 wallet credits add <name> <amount>
