@@ -8,7 +8,7 @@ If you're looking for individual service configuration files, see [[Service Conf
 
 Key                  | Type       | Default                                 | Description
 ---                  | ---        | ---                                     | ---
-EnableSSL            | `boolean`  | `false`                                 | Controls the usage of SSL. See [HTTPS/SSL](https://github.com/festivaldev/Paradise/wiki/ServerSSLSetup) for instructions on how to set up SSL for your server.
+EnableSSL            | `bool`  | `false`                                 | Controls the usage of SSL. See [HTTPS/SSL](https://github.com/festivaldev/Paradise/wiki/ServerSSLSetup) for instructions on how to set up SSL for your server.
 SSLCertificateName   | `string`   |                                         | Sets the friendly name of the SSL certificate to use. The friendly name must be unique or else the server will fail to start.
 Hostname             | `string`   | `localhost`                             | Sets the hostname that Web Services are listening on. Can also be an IP address or FQDN.
 WebServicePort       | `int`      | `8080`                                  | Sets the port that Web Services are listening on. Allowed values are `1024`-`65535`.
@@ -58,13 +58,14 @@ The following table lists all possible configuration options for the Discord Bot
 
 Key                         | Type      | Default | Description
 ---                         | ---       | ---     | ---
-EnableDiscordIntegration    | `boolean` | `false` | A global toggle to enable to disable Discord Bot integration.
+EnableDiscordIntegration    | `bool`    | `false` | A global toggle to enable to disable Discord Bot integration.
 Token                       | `string`  |         | The secret used to authenticate your application on Discord.
 WebHookUrl                  | `string`  |         | The URL of a webhook on your Discord server, used for lobby chat integration.
-ChatIntegration             | `boolean` | `true`  | Enables or disables lobby chat integration.
-CommandIntegration          | `boolean` | `true`  | Enables or disables sending commands to the Web Services (only for authorized members).
-PlayerAnnouncements         | `boolean` | `false` | Enables or disables player join or leave announcements.
-GameAnnouncements           | `boolean` | `false` | Enables or disables game room creation messages.
+ChatIntegration             | `bool`    | `true`  | Enables or disables lobby chat integration.
+CommandIntegration          | `bool`    | `true`  | Enables or disables sending commands to the Web Services (only for authorized members).
+PlayerAnnouncements         | `bool`    | `false` | Enables or disables player join or leave announcements.
+GameAnnouncements           | `bool`    | `false` | Enables or disables game room creation messages.
+ErrorLog                    | `bool`    | `false` | Enables or disables posting runtime errors as messages.
 GuildId                     | `long`    |         | The Discord server (aka. "Guild") on which this bot instance runs on.
 ChatChannelId               | `long`    |         | Sets the channel to use for the lobby chat integration.
 CommandChannelId            | `long`    |         | Sets the channel to use for sending commands to the Web Services.
@@ -87,6 +88,7 @@ To run commands through Discord, you need to link your Discord profile with your
 	<CommandIntegration>true</CommandIntegration>
 	<PlayerAnnouncements>false</PlayerAnnouncements>
 	<GameAnnouncements>false</GameAnnouncements>
+    <ErrorLog>false</ErrorLog>
 
 	<GuildId>0000000000000000000</GuildId>
 	<ChatChannelId>0000000000000000000</ChatChannelId>

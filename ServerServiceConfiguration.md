@@ -366,7 +366,7 @@ In addition to the basic item structure, Weapon Items have the following propert
 | DamagePerProjectile | `int` | Damage applied to players per hit. |
 | DamagePerSecond | `float?` | |
 | DefaultZoomMultiplier | `int` | Default zoom when switching to a weapons scope or ironsight. |
-| HasAutomaticFire | `boolean` | Specifies if a weapon continues to shoot if a player is holding the primary fire key. |
+| HasAutomaticFire | `bool` | Specifies if a weapon continues to shoot if a player is holding the primary fire key. |
 | MaxAmmo | `int` | Maximum amount of ammo a weapon can hold. |
 | MaxZoomMultiplier | `int` | Amount of zoom when fully zoomed in. |
 | MinZoomMultiplier | `int` | Amount of zoom when fully zoomed out. |

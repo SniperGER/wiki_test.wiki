@@ -24,8 +24,8 @@ To enable a feature, it needs a valid Discord Channel ID, which can be copied by
 | --- | --- | --- | --- |
 | ChatIntegration | `bool` | `true` | Allows Discord server members to chat with players in UberStrike's Lobby chat and vice-versa. |
 | CommandIntegration | `bool` | `true` | Allows authorized users to execute commands. |
-| PlayerAnnouncements | `bool` | `true` | Announces players joining or leaving UberStrike. |
-| GameAnnouncements | `bool` | `true` | Announces game room creation, showing game details and allowing Discord users to join the game. |
+| PlayerAnnouncements | `bool` | `false` | Announces players joining or leaving UberStrike. |
+| GameAnnouncements | `bool` | `false` | Announces game room creation, showing game details and allowing Discord users to join the game. |
 | ErrorLog | `bool` | `false` | Posts runtime errors into a specific channel, which can then be used to open a GitHub issue. |
 
 ### Lobby Chat
